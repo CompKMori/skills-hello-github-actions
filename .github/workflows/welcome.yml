@@ -1,0 +1,6 @@
+Name: Post Welcome comment
+on :
+pull_request:
+types: [opened]
+permissions:
+
